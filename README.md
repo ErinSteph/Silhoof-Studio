@@ -84,7 +84,7 @@ On macOS use `shasum -a 256 "filename"`; on Linux use `sha256sum "filename"`; on
 d13c476ee06621402ad9758215ea7c5fdce71efc42c008008d8c8cab92200432  Silhoof Studio-0.3.3-mac-arm64.dmg
 908b485a470d3607d952f59736541abeb46555b7db6e47fd29fd7c5804f13836  Silhoof Studio-0.3.3-mac-x64.dmg
 6698c265cfad21b5e393ff6e853014841ec185416bb65a0ea6cfaeaf0222b70d  Silhoof Studio-0.3.3-linux-x86_64.AppImage
-c7ce64d5453bc490da8b9c9c30a6d8c898e4cbf712a1daa1aaff910367a27a28  Silhoof Studio-0.3.3-win-x64.exe
+b0f7be4f5745e5d581a69def9f65a61a41283790c32f10cdedc12aed4f121629  Silhoof Studio-0.3.3-win-x64.exe
 ```
 
 ## Feedback
