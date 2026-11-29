@@ -10,28 +10,28 @@ An offline desktop workspace for designing, preparing and sending artwork to vin
 
 This repository is the public download and information hub. The application source is maintained separately.
 
-## Download Silhoof Studio 0.3.2
+## Download Silhoof Studio 0.3.3
 
 Installers are hosted by [Emerald Softlab](https://eslab.click/silhoof-studio).
 
 | Platform | Download |
 | --- | --- |
-| macOS — Apple Silicon (M1 and later) | [Download DMG](https://eslab.click/downloads/Silhoof%20Studio-0.3.2-mac-arm64.dmg) |
-| macOS — Intel | [Download DMG](https://eslab.click/downloads/Silhoof%20Studio-0.3.2-mac-x64.dmg) |
-| Windows — x64 | [Download EXE installer](https://eslab.click/downloads/Silhoof%20Studio-0.3.2-win-x64.exe) |
-| Linux — x64 | [Download AppImage](https://eslab.click/downloads/Silhoof%20Studio-0.3.2-linux-x86_64.AppImage) |
+| macOS — Apple Silicon (M1 and later) | [Download DMG](https://eslab.click/downloads/Silhoof%20Studio-0.3.3-mac-arm64.dmg) |
+| macOS — Intel | [Download DMG](https://eslab.click/downloads/Silhoof%20Studio-0.3.3-mac-x64.dmg) |
+| Windows — x64 | [Download EXE installer](https://eslab.click/downloads/Silhoof%20Studio-0.3.3-win-x64.exe) |
+| Linux — x64 | [Download AppImage](https://eslab.click/downloads/Silhoof%20Studio-0.3.3-linux-x86_64.AppImage) |
 
-These are early, unsigned builds. macOS packages are not notarised. Windows and Linux packages were cross-built on macOS and have not been runtime- or hardware-tested on those systems.
+These are early, unsigned builds. macOS packages are not notarised. Windows 10 CC200-20 square and multi-batch grid cuts have been verified. Linux packages were cross-built on macOS and have not been runtime- or hardware-tested.
 
 ## Install and get started
 
 - **macOS:** Open the DMG and copy Silhoof Studio into Applications. Choose the build that matches your Mac. macOS may require approval in System Settings → Privacy & Security because the app is unsigned.
-- **Windows:** Run the EXE installer and choose an installation location. Direct USB access requires a compatible libusb interface driver; the installer does not replace vendor drivers.
+- **Windows:** Run the EXE installer and choose an installation location. Supported Graphtec/Silhouette printer-class devices use Windows’ existing USB printer driver; devices already using WinUSB retain it. No driver replacement is needed for the verified CC200-20 setup. **Microsoft Defender currently flags the unsigned USB helper; this is unresolved and can prevent USB use.**
 - **Linux:** Make the AppImage executable, then run it:
 
   ```sh
-  chmod +x "Silhoof Studio-0.3.2-linux-x86_64.AppImage"
-  "./Silhoof Studio-0.3.2-linux-x86_64.AppImage"
+  chmod +x "Silhoof Studio-0.3.3-linux-x86_64.AppImage"
+  "./Silhoof Studio-0.3.3-linux-x86_64.AppImage"
   ```
 
   A graphical desktop, FUSE2 support (or AppImage extraction), Electron's GTK/NSS dependencies and `libudev.so.1` are required. If USB access is denied, the package includes `60-silhoof-cutters.rules` for an administrator to install into `/etc/udev/rules.d/`, reload and reconnect the cutter.
@@ -54,7 +54,7 @@ Create a project, select the correct cutter profile and page size, then import o
 
 | Family | Current scope | Validation |
 | --- | --- | --- |
-| Graphtec Craft Robo CC200-20 | Direct USB cutting/plotting | Regular use confirmed on Apple Silicon macOS |
+| Graphtec Craft Robo CC200-20 | Direct USB cutting/plotting | Regular use confirmed on Apple Silicon macOS; square and multi-batch grid cuts verified on Windows 10; square and multi-batch grid cuts confirmed on Windows 10 |
 | Craft Robo CC300-20 and Silhouette SD | Direct USB profiles | Experimental; no physical testing in Silhoof |
 | Silhouette Portrait 1–4 | Direct USB profiles | Experimental; no physical testing in Silhoof |
 | Silhouette Cameo 1–5, Cameo 4 Plus/Pro, Cameo 5 Plus, Cameo Pro MK-II, Cameo 5 Alpha/Alpha Plus | Direct USB profiles | Experimental; no physical testing in Silhoof |
@@ -70,21 +70,21 @@ The editor permits long pages, but each cutter profile enforces its own physical
 
 **Stopping a job:** “Stop transmission” stops further host writes and monitoring; it cannot retract commands already buffered by the cutter. Use the machine's own stop/standby control to stop motion.
 
-## Version 0.3.2
+## Version 0.3.3
 
-The CC200 USB sender now uses command-aligned batches of at most 512 bytes, with 64-byte writes and readiness checks between batches. The release includes the editor, Brother export/experimental transfer and all four platform packages listed above.
+Adds Windows USB printer-class access through the existing driver and fixes cross-platform packaging to load the matching native USB addon. CC200-20 square and 25-square grid cuts were confirmed on Windows 10, including readiness checks across three transfer batches. All four platform downloads use version 0.3.3. The Windows Defender detection described above remains unresolved.
 
 ## Verify your download
 
-Compare your downloaded file's SHA-256 checksum with the matching value below.
+Compare your downloaded file's SHA-256 checksum with the matching value below, or use the [checksum file](https://eslab.click/downloads/SHA256SUMS-0.3.3.txt).
 
 On macOS use `shasum -a 256 "filename"`; on Linux use `sha256sum "filename"`; on Windows PowerShell use `Get-FileHash "filename" -Algorithm SHA256`.
 
 ```text
-7a9d168610be65bbcbbcc74268dc4e996de40d4643872e94ce3fe96960b8f6f4  Silhoof Studio-0.3.2-mac-arm64.dmg
-73e8de2089e2517d5bbd27a80461492608b75a176f2517f8c85e1f7c0913753c  Silhoof Studio-0.3.2-mac-x64.dmg
-fb9ccdbf1819366a26cb6e1182dc6b380cf0d0f352468453ac22348a8ce83c05  Silhoof Studio-0.3.2-linux-x86_64.AppImage
-099274a11bc4125e51ddfeafa9a1710e128745cedc71a898d9428db92adb7d25  Silhoof Studio-0.3.2-win-x64.exe
+d13c476ee06621402ad9758215ea7c5fdce71efc42c008008d8c8cab92200432  Silhoof Studio-0.3.3-mac-arm64.dmg
+908b485a470d3607d952f59736541abeb46555b7db6e47fd29fd7c5804f13836  Silhoof Studio-0.3.3-mac-x64.dmg
+6698c265cfad21b5e393ff6e853014841ec185416bb65a0ea6cfaeaf0222b70d  Silhoof Studio-0.3.3-linux-x86_64.AppImage
+c7ce64d5453bc490da8b9c9c30a6d8c898e4cbf712a1daa1aaff910367a27a28  Silhoof Studio-0.3.3-win-x64.exe
 ```
 
 ## Feedback
