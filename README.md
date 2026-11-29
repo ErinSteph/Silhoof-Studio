@@ -1,3 +1,6 @@
+
+<img width="300" src="https://github.com/user-attachments/assets/3b101749-9125-4b90-add1-53e669f09f2c" />
+
 # Silhoof Studio
 
 <img width="700" src="https://github.com/user-attachments/assets/54a8273c-f489-432c-bb9f-d89a7ce68c62" />
