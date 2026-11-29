@@ -51,7 +51,7 @@ Create a project, select the correct cutter profile and page size, then import o
 
 | Family | Current scope | Validation |
 | --- | --- | --- |
-| Graphtec Craft Robo CC200-20 | Direct USB cutting/plotting; 200 × 1,000 mm profile | A physical 10 × 10 mm square test was confirmed on Apple Silicon macOS |
+| Graphtec Craft Robo CC200-20 | Direct USB cutting/plotting | Regular use confirmed on Apple Silicon macOS |
 | Craft Robo CC300-20 and Silhouette SD | Direct USB profiles | Experimental; no physical testing in Silhoof |
 | Silhouette Portrait 1–4 | Direct USB profiles | Experimental; no physical testing in Silhoof |
 | Silhouette Cameo 1–5, Cameo 4 Plus/Pro, Cameo 5 Plus, Cameo Pro MK-II, Cameo 5 Alpha/Alpha Plus | Direct USB profiles | Experimental; no physical testing in Silhoof |
