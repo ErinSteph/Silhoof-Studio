@@ -1,6 +1,9 @@
 # Silhoof Studio
 
-An offline desktop workspace for designing, preparing and sending artwork to vinyl cutters and plotters. Import SVG artwork, trace images, create text and shapes, and prepare cuts with dimensions in millimetres. Artwork and project files stay on your computer; fonts are bundled for offline use.
+<img width="700" src="https://github.com/user-attachments/assets/54a8273c-f489-432c-bb9f-d89a7ce68c62" />
+
+
+An offline desktop workspace for designing, preparing and sending artwork to vinyl cutters and plotters. Import SVG, PNG, JPEG, etc. artwork, trace images, create text and shapes, and prepare cuts with dimensions in millimetres, and send to your machine. Artwork and project files stay on your computer; fonts are bundled for offline use.
 
 This repository is the public download and information hub. The application source is maintained separately.
 
