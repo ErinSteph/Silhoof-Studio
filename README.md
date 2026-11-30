@@ -10,16 +10,16 @@ An offline desktop workspace for designing, preparing and sending artwork to vin
 
 This repository is the public download and information hub. The application source is maintained separately.
 
-## Download Silhoof Studio 0.3.3
+## Download Silhoof Studio 0.3.4
 
 Installers are hosted by [Emerald Softlab](https://eslab.click/silhoof-studio).
 
 | Platform | Download |
 | --- | --- |
-| macOS — Apple Silicon (M1 and later) | [Download DMG](https://eslab.click/downloads/Silhoof%20Studio-0.3.3-mac-arm64.dmg) |
-| macOS — Intel | [Download DMG](https://eslab.click/downloads/Silhoof%20Studio-0.3.3-mac-x64.dmg) |
-| Windows — x64 | [Download EXE installer](https://eslab.click/downloads/Silhoof%20Studio-0.3.3-win-x64.exe) |
-| Linux — x64 | [Download AppImage](https://eslab.click/downloads/Silhoof%20Studio-0.3.3-linux-x86_64.AppImage) |
+| macOS — Apple Silicon (M1 and later) | [Download DMG](https://eslab.click/downloads/Silhoof%20Studio-0.3.4-mac-arm64.dmg) |
+| macOS — Intel | [Download DMG](https://eslab.click/downloads/Silhoof%20Studio-0.3.4-mac-x64.dmg) |
+| Windows — x64 | [Download EXE installer](https://eslab.click/downloads/Silhoof%20Studio-0.3.4-win-x64.exe) |
+| Linux — x64 | [Download AppImage](https://eslab.click/downloads/Silhoof%20Studio-0.3.4-linux-x86_64.AppImage) |
 
 These are early, unsigned builds. macOS packages are not notarised. Windows 10 CC200-20 square and multi-batch grid cuts have been verified. Linux packages were cross-built on macOS and have not been runtime- or hardware-tested.
 
@@ -30,8 +30,8 @@ These are early, unsigned builds. macOS packages are not notarised. Windows 10 C
 - **Linux:** Make the AppImage executable, then run it:
 
   ```sh
-  chmod +x "Silhoof Studio-0.3.3-linux-x86_64.AppImage"
-  "./Silhoof Studio-0.3.3-linux-x86_64.AppImage"
+  chmod +x "Silhoof Studio-0.3.4-linux-x86_64.AppImage"
+  "./Silhoof Studio-0.3.4-linux-x86_64.AppImage"
   ```
 
   A graphical desktop, FUSE2 support (or AppImage extraction), Electron's GTK/NSS dependencies and `libudev.so.1` are required. If USB access is denied, the package includes `60-silhoof-cutters.rules` for an administrator to install into `/etc/udev/rules.d/`, reload and reconnect the cutter.
@@ -70,21 +70,21 @@ The editor permits long pages, but each cutter profile enforces its own physical
 
 **Stopping a job:** “Stop transmission” stops further host writes and monitoring; it cannot retract commands already buffered by the cutter. Use the machine's own stop/standby control to stop motion.
 
-## Version 0.3.3
+## Version 0.3.4
 
-Adds Windows USB printer-class access through the existing driver and fixes cross-platform packaging to load the matching native USB addon. CC200-20 square and 25-square grid cuts were confirmed on Windows 10, including readiness checks across three transfer batches. All four platform downloads use version 0.3.3. The Windows Defender detection described above remains unresolved.
+Adds higher resolution bitmap tracing and smooth Bézier curves with adjustable tolerance and noise smoothing. Projects and SVG exports retain the curves. Windows still uses the existing USB printer driver on supported cutters, and the Defender detection described above remains unresolved.
 
 ## Verify your download
 
-Compare your downloaded file's SHA-256 checksum with the matching value below, or use the [checksum file](https://eslab.click/downloads/SHA256SUMS-0.3.3.txt).
+Compare your downloaded file's SHA-256 checksum with the matching value below, or use the [checksum file](https://eslab.click/downloads/SHA256SUMS-0.3.4.txt).
 
 On macOS use `shasum -a 256 "filename"`; on Linux use `sha256sum "filename"`; on Windows PowerShell use `Get-FileHash "filename" -Algorithm SHA256`.
 
 ```text
-d13c476ee06621402ad9758215ea7c5fdce71efc42c008008d8c8cab92200432  Silhoof Studio-0.3.3-mac-arm64.dmg
-908b485a470d3607d952f59736541abeb46555b7db6e47fd29fd7c5804f13836  Silhoof Studio-0.3.3-mac-x64.dmg
-6698c265cfad21b5e393ff6e853014841ec185416bb65a0ea6cfaeaf0222b70d  Silhoof Studio-0.3.3-linux-x86_64.AppImage
-b0f7be4f5745e5d581a69def9f65a61a41283790c32f10cdedc12aed4f121629  Silhoof Studio-0.3.3-win-x64.exe
+7f31f3959f095791c8cb0e7153e6bad078a4dbdc2fd18003b7281ca34e6a6e50  Silhoof Studio-0.3.4-mac-arm64.dmg
+0132613d0271e5863e602f6e5fb8ea6e765de7bb67f9331f82ca12b9bf1624de  Silhoof Studio-0.3.4-mac-x64.dmg
+722dc6d8293cfe9ac0aa38791be028ca0d420117f5b1ee70141a222d0d5df920  Silhoof Studio-0.3.4-linux-x86_64.AppImage
+76f341b6a0ea0fb56706ffc49b622a7fe63772e849d456c03e0ff8908e6e71f7  Silhoof Studio-0.3.4-win-x64.exe
 ```
 
 ## Feedback
